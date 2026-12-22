@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "spartan_weaponry_unofficial:boomerang_iron",
+    "#twilightforest:fiery_vial"
+  ],
+  "result": {
+    "id": "spartantwilight:fiery_boomerang"
+  }
+}

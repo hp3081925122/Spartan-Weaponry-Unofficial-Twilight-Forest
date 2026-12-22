@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:battle_hammer",
+  "key": {
+    "#": "#c:ingots/steeleaf",
+    "|": "spartan_weaponry_unofficial:handle"
+  },
+  "pattern": [
+    "###",
+    "###",
+    " | "
+  ],
+  "result": {
+    "id": "spartantwilight:steeleaf_battle_hammer",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:looting": 2
+      }
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "battle_hammer"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

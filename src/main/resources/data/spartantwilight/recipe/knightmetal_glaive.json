@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:glaive",
+  "key": {
+    "#": "#c:ingots/knightmetal",
+    "/": "spartan_weaponry_unofficial:pole"
+  },
+  "pattern": [
+    " #",
+    " #",
+    " /"
+  ],
+  "result": {
+    "id": "spartantwilight:knightmetal_glaive"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "glaive"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

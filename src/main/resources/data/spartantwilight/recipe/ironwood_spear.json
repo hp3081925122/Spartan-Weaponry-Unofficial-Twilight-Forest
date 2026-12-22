@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:spear",
+  "key": {
+    "#": "#c:ingots/ironwood",
+    "/": "spartan_weaponry_unofficial:pole"
+  },
+  "pattern": [
+    "#",
+    "/"
+  ],
+  "result": {
+    "id": "spartantwilight:ironwood_spear",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:knockback": 1
+      }
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "spear"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

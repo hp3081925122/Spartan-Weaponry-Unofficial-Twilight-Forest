@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:katana",
+  "key": {
+    "#": "#c:ingots/ironwood",
+    "|": "spartan_weaponry_unofficial:handle"
+  },
+  "pattern": [
+    "  #",
+    " # ",
+    "|  "
+  ],
+  "result": {
+    "id": "spartantwilight:ironwood_katana",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:knockback": 1
+      }
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "katana"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

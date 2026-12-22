@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:spear",
+  "key": {
+    "#": "#c:ingots/steeleaf",
+    "/": "spartan_weaponry_unofficial:pole"
+  },
+  "pattern": [
+    "#",
+    "/"
+  ],
+  "result": {
+    "id": "spartantwilight:steeleaf_spear",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:looting": 2
+      }
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "spear"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

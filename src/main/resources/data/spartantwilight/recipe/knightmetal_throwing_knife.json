@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:throwing_knife",
+  "key": {
+    "#": "#c:ingots/knightmetal",
+    "|": "spartan_weaponry_unofficial:handle"
+  },
+  "pattern": [
+    "|#"
+  ],
+  "result": {
+    "id": "spartantwilight:knightmetal_throwing_knife"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "throwing_knife"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

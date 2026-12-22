@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:javelin",
+  "key": {
+    "#": "#c:ingots/steeleaf",
+    "/": "spartan_weaponry_unofficial:pole"
+  },
+  "pattern": [
+    "/#"
+  ],
+  "result": {
+    "id": "spartantwilight:steeleaf_javelin",
+    "components": {
+      "minecraft:enchantments": {
+        "spartan_weaponry_unofficial:lucky_throw": 2
+      }
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "javelin"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

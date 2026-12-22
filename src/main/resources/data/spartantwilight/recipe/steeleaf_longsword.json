@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:longsword",
+  "key": {
+    "#": "#c:ingots/steeleaf",
+    "|": "spartan_weaponry_unofficial:handle"
+  },
+  "pattern": [
+    " # ",
+    " # ",
+    "#|#"
+  ],
+  "result": {
+    "id": "spartantwilight:steeleaf_longsword",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:looting": 2
+      }
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "longsword"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

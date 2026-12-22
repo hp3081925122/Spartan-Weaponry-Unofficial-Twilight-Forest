@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "spartan_weaponry_unofficial:iron_halberd",
+    "#twilightforest:fiery_vial",
+    "#twilightforest:fiery_vial",
+    "#twilightforest:fiery_vial",
+    "#twilightforest:fiery_vial",
+    "#c:rods/blaze",
+    "#c:rods/blaze"
+  ],
+  "result": {
+    "id": "spartantwilight:fiery_halberd"
+  }
+}

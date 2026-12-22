@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "spartan_weaponry_unofficial:javelin_iron",
+    "#twilightforest:fiery_vial",
+    "#c:rods/blaze",
+    "#c:rods/blaze"
+  ],
+  "result": {
+    "id": "spartantwilight:fiery_javelin"
+  }
+}

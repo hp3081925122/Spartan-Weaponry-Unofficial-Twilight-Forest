@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:longbow",
+  "key": {
+    "#": "#c:ingots/knightmetal",
+    "/": "#c:rods/wooden",
+    "|": "spartan_weaponry_unofficial:handle",
+    "~": "#c:strings"
+  },
+  "pattern": [
+    "|/#",
+    "/ ~",
+    "#~~"
+  ],
+  "result": {
+    "id": "spartantwilight:knightmetal_longbow"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "longbow"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

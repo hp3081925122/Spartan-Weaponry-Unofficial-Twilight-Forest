@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "spartan_weaponry_unofficial:throwing_knife_iron",
+    "#twilightforest:fiery_vial",
+    "#c:rods/blaze"
+  ],
+  "result": {
+    "id": "spartantwilight:fiery_throwing_knife"
+  }
+}

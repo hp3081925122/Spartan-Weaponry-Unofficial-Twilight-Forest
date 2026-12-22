@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:parrying_dagger",
+  "key": {
+    "#": "#c:ingots/steeleaf",
+    "|": "spartan_weaponry_unofficial:handle"
+  },
+  "pattern": [
+    " #",
+    "#|"
+  ],
+  "result": {
+    "id": "spartantwilight:steeleaf_parrying_dagger",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:looting": 2
+      }
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "parrying_dagger"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

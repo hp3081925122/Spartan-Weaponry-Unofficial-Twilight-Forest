@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:battleaxe",
+  "key": {
+    "#": "#c:ingots/ironwood",
+    "/": "#c:rods/wooden",
+    "|": "spartan_weaponry_unofficial:handle"
+  },
+  "pattern": [
+    "###",
+    "#/#",
+    " | "
+  ],
+  "result": {
+    "id": "spartantwilight:ironwood_battleaxe",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:fortune": 1,
+        "minecraft:knockback": 1
+      }
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "battleaxe"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

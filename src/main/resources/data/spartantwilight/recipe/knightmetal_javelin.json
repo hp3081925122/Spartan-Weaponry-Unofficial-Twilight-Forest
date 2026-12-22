@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:javelin",
+  "key": {
+    "#": "#c:ingots/knightmetal",
+    "/": "spartan_weaponry_unofficial:pole"
+  },
+  "pattern": [
+    "/#"
+  ],
+  "result": {
+    "id": "spartantwilight:knightmetal_javelin"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "javelin"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

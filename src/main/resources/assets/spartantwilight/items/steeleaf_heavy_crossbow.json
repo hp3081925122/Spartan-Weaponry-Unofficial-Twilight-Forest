@@ -1,0 +1,57 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "spartan_weaponry_unofficial:weapon_state",
+    "kind": "loaded",
+    "fallback": {
+      "type": "minecraft:condition",
+      "property": "minecraft:using_item",
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "spartantwilight:item/steeleaf_heavy_crossbow"
+      },
+      "on_true": {
+        "type": "minecraft:range_dispatch",
+        "property": "spartan_weaponry_unofficial:weapon_state",
+        "kind": "pull",
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "spartantwilight:item/steeleaf_heavy_crossbow_pulling_0"
+        },
+        "entries": [
+          {
+            "threshold": 0.65,
+            "model": {
+              "type": "minecraft:model",
+              "model": "spartantwilight:item/steeleaf_heavy_crossbow_pulling_1"
+            }
+          },
+          {
+            "threshold": 1.0,
+            "model": {
+              "type": "minecraft:model",
+              "model": "spartantwilight:item/steeleaf_heavy_crossbow_pulling_2"
+            }
+          }
+        ]
+      }
+    },
+    "entries": [
+      {
+        "threshold": 1.0,
+        "model": {
+          "type": "minecraft:condition",
+          "property": "minecraft:using_item",
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "spartantwilight:item/steeleaf_heavy_crossbow_loaded"
+          },
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "spartantwilight:item/steeleaf_heavy_crossbow_firing"
+          }
+        }
+      }
+    ]
+  }
+}

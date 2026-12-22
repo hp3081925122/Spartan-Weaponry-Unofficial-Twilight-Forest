@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:greatsword",
+  "key": {
+    "#": "#c:ingots/fiery",
+    "|": "minecraft:blaze_rod"
+  },
+  "pattern": [
+    " # ",
+    "###",
+    "#|#"
+  ],
+  "result": {
+    "id": "spartantwilight:fiery_greatsword"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "greatsword"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

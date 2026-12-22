@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:pike",
+  "key": {
+    "#": "#c:ingots/fiery",
+    "/": "spartantwilight:blaze_pole"
+  },
+  "pattern": [
+    "#",
+    "/",
+    "/"
+  ],
+  "result": {
+    "id": "spartantwilight:fiery_pike"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "pike"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

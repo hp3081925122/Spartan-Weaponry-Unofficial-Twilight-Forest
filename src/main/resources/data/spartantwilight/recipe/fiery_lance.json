@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:lance",
+  "key": {
+    "#": "#c:ingots/fiery",
+    "/": "spartantwilight:blaze_pole",
+    "|": "minecraft:blaze_rod"
+  },
+  "pattern": [
+    "  #",
+    "#/ ",
+    "|# "
+  ],
+  "result": {
+    "id": "spartantwilight:fiery_lance"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "lance"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

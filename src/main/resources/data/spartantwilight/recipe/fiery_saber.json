@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:saber",
+  "key": {
+    "#": "#c:ingots/fiery",
+    "|": "minecraft:blaze_rod"
+  },
+  "pattern": [
+    " #",
+    " #",
+    "#|"
+  ],
+  "result": {
+    "id": "spartantwilight:fiery_saber"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "saber"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

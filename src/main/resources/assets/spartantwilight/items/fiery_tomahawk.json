@@ -1,0 +1,34 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "spartan_weaponry_unofficial:weapon_state",
+    "kind": "empty",
+    "fallback": {
+      "type": "minecraft:range_dispatch",
+      "property": "spartan_weaponry_unofficial:weapon_state",
+      "kind": "throwing",
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "spartantwilight:item/fiery_tomahawk"
+      },
+      "entries": [
+        {
+          "threshold": 1.0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "spartantwilight:item/fiery_tomahawk_throwing"
+          }
+        }
+      ]
+    },
+    "entries": [
+      {
+        "threshold": 1.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "spartan_weaponry_unofficial:item/base/tomahawk_empty"
+        }
+      }
+    ]
+  }
+}

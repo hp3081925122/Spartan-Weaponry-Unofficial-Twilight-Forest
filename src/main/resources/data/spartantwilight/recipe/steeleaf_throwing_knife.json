@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:throwing_knife",
+  "key": {
+    "#": "#c:ingots/steeleaf",
+    "|": "spartan_weaponry_unofficial:handle"
+  },
+  "pattern": [
+    "|#"
+  ],
+  "result": {
+    "id": "spartantwilight:steeleaf_throwing_knife",
+    "components": {
+      "minecraft:enchantments": {
+        "spartan_weaponry_unofficial:lucky_throw": 2
+      }
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "throwing_knife"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:javelin",
+  "key": {
+    "#": "#c:ingots/ironwood",
+    "/": "spartan_weaponry_unofficial:pole"
+  },
+  "pattern": [
+    "/#"
+  ],
+  "result": {
+    "id": "spartantwilight:ironwood_javelin",
+    "components": {
+      "minecraft:enchantments": {
+        "spartan_weaponry_unofficial:propel": 1
+      }
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "javelin"
+      ]
+    }
+  ],
+  "category": "equipment"
+}
