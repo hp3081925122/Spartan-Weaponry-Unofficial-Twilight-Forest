@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:lance",
+  "key": {
+    "#": {
+      "tag": "c:ingots/ironwood"
+    },
+    "/": {
+      "item": "spartan_weaponry_unofficial:pole"
+    },
+    "|": {
+      "item": "spartan_weaponry_unofficial:handle"
+    }
+  },
+  "pattern": [
+    "  #",
+    "#/ ",
+    "|# "
+  ],
+  "result": {
+    "id": "spartantwilight:ironwood_lance",
+    "components": {
+      "minecraft:enchantments": {
+        "levels": {
+          "minecraft:knockback": 1
+        }
+      }
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "lance"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

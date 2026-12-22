@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:tomahawk",
+  "key": {
+    "#": {
+      "tag": "c:ingots/ironwood"
+    },
+    "|": {
+      "item": "spartan_weaponry_unofficial:handle"
+    }
+  },
+  "pattern": [
+    "|#",
+    " #"
+  ],
+  "result": {
+    "id": "spartantwilight:ironwood_tomahawk",
+    "components": {
+      "minecraft:enchantments": {
+        "levels": {
+          "spartan_weaponry_unofficial:propel": 1
+        }
+      }
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "tomahawk"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

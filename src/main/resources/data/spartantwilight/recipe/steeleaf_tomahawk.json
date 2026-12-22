@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:tomahawk",
+  "key": {
+    "#": {
+      "tag": "c:ingots/steeleaf"
+    },
+    "|": {
+      "item": "spartan_weaponry_unofficial:handle"
+    }
+  },
+  "pattern": [
+    "|#",
+    " #"
+  ],
+  "result": {
+    "id": "spartantwilight:steeleaf_tomahawk",
+    "components": {
+      "minecraft:enchantments": {
+        "levels": {
+          "spartan_weaponry_unofficial:lucky_throw": 2
+        }
+      }
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "tomahawk"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

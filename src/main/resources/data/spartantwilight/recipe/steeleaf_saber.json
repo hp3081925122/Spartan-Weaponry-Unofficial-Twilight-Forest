@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:saber",
+  "key": {
+    "#": {
+      "tag": "c:ingots/steeleaf"
+    },
+    "|": {
+      "item": "spartan_weaponry_unofficial:handle"
+    }
+  },
+  "pattern": [
+    " #",
+    " #",
+    "#|"
+  ],
+  "result": {
+    "id": "spartantwilight:steeleaf_saber",
+    "components": {
+      "minecraft:enchantments": {
+        "levels": {
+          "minecraft:looting": 2
+        }
+      }
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "saber"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

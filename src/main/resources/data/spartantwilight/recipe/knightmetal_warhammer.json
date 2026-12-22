@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:warhammer",
+  "key": {
+    "#": {
+      "tag": "c:ingots/knightmetal"
+    },
+    "|": {
+      "item": "spartan_weaponry_unofficial:handle"
+    }
+  },
+  "pattern": [
+    " #",
+    "##",
+    " |"
+  ],
+  "result": {
+    "id": "spartantwilight:knightmetal_warhammer"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "warhammer"
+      ]
+    }
+  ],
+  "category": "equipment"
+}

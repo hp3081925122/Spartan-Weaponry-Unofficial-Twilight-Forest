@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:boomerang",
+  "key": {
+    "#": {
+      "tag": "c:ingots/steeleaf"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "#PP",
+    "P  ",
+    "P  "
+  ],
+  "result": {
+    "id": "spartantwilight:steeleaf_boomerang",
+    "components": {
+      "minecraft:enchantments": {
+        "levels": {
+          "spartan_weaponry_unofficial:lucky_throw": 2
+        }
+      }
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "boomerang"
+      ]
+    }
+  ],
+  "category": "equipment"
+}
